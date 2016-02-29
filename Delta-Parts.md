@@ -68,3 +68,7 @@ BOM:
 * 1x PROBE_MOUNT (not necessary)
 * 1x EXTRUDER_WASHER (not necessary)
 * Xx T-SLOT_INSERT (not necessary)
+
+
+### Cosmetics (optional)
+* Black light LEDs - http://www.amazon.com/Flexible-Lights-16-4ft-Non-waterproof-Lighting/dp/B00HSF64E6/ref=sr_1_3?ie=UTF8&qid=1456773770&sr=8-3&keywords=blacklight+led 
