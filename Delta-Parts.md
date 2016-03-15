@@ -4,7 +4,7 @@ BOM:
 
 ### General:
 
-* x 240MM 2020 extrusions
+* 9x 240MM 2020 extrusions
 * 3x 620MM 2020 extrusions
 * 70x T-slot M3 inserts - possibly 40 [printed](http://www.thingiverse.com/thing:869163) ones
 * 100x M3 Screws (10-20 mm)
