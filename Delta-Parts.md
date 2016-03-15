@@ -4,11 +4,11 @@ BOM:
 
 ### General:
 
-* 9x 240MM 2020 extrusions
-* 3x 620MM 2020 extrusions
-* 70x T-slot M3 inserts - possibly 40 [printed](http://www.thingiverse.com/thing:869163) ones
-* 100x M3 Screws (10-20 mm)
-* 100x M3 Nuts
+* 9x 240MM 2020 extrusions | [ebay #1](http://www.ebay.com/itm/Sintron-2020-Openbeam-Aluminum-Extrusion-Kit-4-3D-printer-mini-Kossel-Rostock-/251922953562?hash=item3aa7c7355a:g:WL8AAOSwv0tVMLue)
+* 3x 620MM 2020 extrusions | ^ ebay #1 ^
+* 70x T-slot M3 inserts | ^ ebay #1 35ct ^, possibly 40 [printed](http://www.thingiverse.com/thing:869163) ones 
+* 100x M3 Screws (10-20 mm) | ^ ebay #1 35ct ^
+* 100x M3 Nuts | ^ ebay #1 35ct ^
 
 ### Motion:
 
@@ -72,3 +72,6 @@ BOM:
 
 ### Cosmetics (optional)
 * Black light LEDs - http://www.amazon.com/Flexible-Lights-16-4ft-Non-waterproof-Lighting/dp/B00HSF64E6/ref=sr_1_3?ie=UTF8&qid=1456773770&sr=8-3&keywords=blacklight+led 
+
+
+[Electronics Kit](http://www.ebay.com/itm/SINTRON-3D-Printer-Kossel-Mini-Electronic-Full-Kit-w-Bowden-MK8-Extruder-MK3-/262003565962?hash=item3d00a1258a:g:Z7IAAOSw9N1VzEBb)
