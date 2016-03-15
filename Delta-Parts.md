@@ -2,7 +2,8 @@
 
 BOM:
 
-### General: [ebay #1](http://www.ebay.com/itm/Sintron-2020-Openbeam-Aluminum-Extrusion-Kit-4-3D-printer-mini-Kossel-Rostock-/251922953562?hash=item3aa7c7355a:g:WL8AAOSwv0tVMLue) $49.95 (35ct M3 T-slot/ Screws / Nuts)
+### General:
+[ebay #1](http://www.ebay.com/itm/Sintron-2020-Openbeam-Aluminum-Extrusion-Kit-4-3D-printer-mini-Kossel-Rostock-/251922953562?hash=item3aa7c7355a:g:WL8AAOSwv0tVMLue) $49.95 (35ct M3 T-slot/ Screws / Nuts)
  
 * 9x 240MM 2020 extrusions
 * 3x 620MM 2020 extrusions
@@ -21,7 +22,8 @@ BOM:
 * 3x Omron mechanical switch
 
 
-### Extruder: [Ebay](http://www.ebay.com/itm/1-75mm-3D-printer-Kossel-Mini-MK8-Extruder-for-Bowden-Delta-Rostock-Nema-17-/271928581830?hash=item3f5034dec6:g:RjsAAOSw~gRViaZ-) $24.95
+### Extruder:
+[ebay](http://www.ebay.com/itm/1-75mm-3D-printer-Kossel-Mini-MK8-Extruder-for-Bowden-Delta-Rostock-Nema-17-/271928581830?hash=item3f5034dec6:g:RjsAAOSw~gRViaZ-) $24.95
 
 * 1x Geared (5:1) NEMA 17 Motor
 * 1x MK7 Hobbed Gear (ID=8mm)
