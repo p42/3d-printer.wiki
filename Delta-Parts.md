@@ -1,6 +1,7 @@
 # List of Parts
-[*Purchases](Purchases)
 BOM:
+
+[*Purchases](Purchases)
 
 ### General:
 [ebay #1](http://www.ebay.com/itm/Sintron-2020-Openbeam-Aluminum-Extrusion-Kit-4-3D-printer-mini-Kossel-Rostock-/251922953562?hash=item3aa7c7355a:g:WL8AAOSwv0tVMLue) $49.95 (35ct M3 T-slot/ Screws / Nuts)
