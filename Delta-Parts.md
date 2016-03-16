@@ -1,5 +1,5 @@
 # List of Parts
-
+[*Purchases](Purchases)
 BOM:
 
 ### General:
