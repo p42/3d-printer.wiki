@@ -5,7 +5,7 @@ BOM:
 ### General:
 [ebay #1](http://www.ebay.com/itm/Sintron-2020-Openbeam-Aluminum-Extrusion-Kit-4-3D-printer-mini-Kossel-Rostock-/251922953562?hash=item3aa7c7355a:g:WL8AAOSwv0tVMLue) $49.95 (35ct M3 T-slot/ Screws / Nuts)
  
-* 9x 240MM 2020 extrusions
+* 9x 240MM 2020 extrusions - 8020.net -262.00  / 5 = $52.40
 * 3x 620MM 2020 extrusions
 * 70x T-slot M3 inserts | possibly 40 [printed](http://www.thingiverse.com/thing:869163) ones 
 * 100x M3 Screws (10-20 mm)
