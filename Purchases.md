@@ -1,11 +1,13 @@
-## Group Buys to save on shipping
+#### Group Buys to save on shipping
 
 Extrusions from 8020.net - Nate purchased  $262.00  / 5 = $52.40 
 
-## Individual Buys.. This is what we each need
+#### Individual Buys.. This is what we each need
 
 Nuts and Washers from Fastenal - Adam purchased $19.53
 
 US Ship Nema 17 Stepper Motor Bipolar 84oz.in(59Ncm) CNC/3D Printer Reprap Robot - Adam purchased $125.36 / 3 = $41.79 (Adam, Nate, Jordan)
 
 Controller MKS SBASE V1.2 + Touch Screen and WiFi module [AliExpress](http://www.aliexpress.com/item/3Dpriter-Smoothieware-controller-board-MKS-SBASE-V1-2-opensource-32bit-Smoothieboard-Arm-support-Ethernet-preinstalled-heatsinks/32384368763.html) - Jordan purchased $227.44 / 2 = $112.72 (Adam, Jordan)
+
+Linear Rail Slide [AliExpress](http://www.aliexpress.com/item/Kossel-Mini-MGN12-12mm-miniature-linear-rail-slide-3pcs-12mm-L-400mm-rail-3pcs-MGN12H-carriage/1864490738.html) $65.44 (Order individually for free shipping)
