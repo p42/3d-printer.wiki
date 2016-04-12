@@ -8,6 +8,8 @@ Nuts and Washers from Fastenal - Adam purchased $19.53
 
 US Ship Nema 17 Stepper Motor Bipolar 84oz.in(59Ncm) CNC/3D Printer Reprap Robot - Adam purchased $125.36 / 3 = $41.79 (Adam, Nate, Jordan)
 
+SUPERNIGHT 12V 30A 360W Switching Power Supply for LED Strip Light - Adam purchased $74.88 (Adam, Nate, Jordan)
+
 Controller MKS SBASE V1.2 + Touch Screen and WiFi module [AliExpress](http://www.aliexpress.com/item/3Dpriter-Smoothieware-controller-board-MKS-SBASE-V1-2-opensource-32bit-Smoothieboard-Arm-support-Ethernet-preinstalled-heatsinks/32384368763.html) - Jordan purchased $227.44 / 2 = $112.72 (Adam, Jordan)
 
 Nate ordered a controller kit...http://www.amazon.com/OSOYOO-Printer-Controller-Stepper-Heatsink/dp/B0111ZSS2O?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00  37.50
