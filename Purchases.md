@@ -12,6 +12,8 @@ SUPERNIGHT 12V 30A 360W Switching Power Supply for LED Strip Light - Adam purcha
 
 Controller MKS SBASE V1.2 + Touch Screen and WiFi module [AliExpress](http://www.aliexpress.com/item/3Dpriter-Smoothieware-controller-board-MKS-SBASE-V1-2-opensource-32bit-Smoothieboard-Arm-support-Ethernet-preinstalled-heatsinks/32384368763.html) - Jordan purchased $227.44 / 2 = $112.72 (Adam, Jordan)
 
+MakerGeeks Custom All Metal Hotend 1.75mm w/ bowden push-to-fit - Adam purchased $113.85 (Adam, Nate, Jordan)
+
 Nate ordered a controller kit...http://www.amazon.com/OSOYOO-Printer-Controller-Stepper-Heatsink/dp/B0111ZSS2O?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00  37.50
 
 Linear Rail Slide [AliExpress](http://www.aliexpress.com/item/Kossel-Mini-MGN12-12mm-miniature-linear-rail-slide-3pcs-12mm-L-400mm-rail-3pcs-MGN12H-carriage/1864490738.html) $65.44 (Order individually for free shipping)
