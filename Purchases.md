@@ -21,3 +21,5 @@ High Precision Silver Model Flange Ball Bearings Metal Seal Shielded - Adam purc
 Nate ordered a controller kit...http://www.amazon.com/OSOYOO-Printer-Controller-Stepper-Heatsink/dp/B0111ZSS2O?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00  37.50
 
 Linear Rail Slide [AliExpress](http://www.aliexpress.com/item/Kossel-Mini-MGN12-12mm-miniature-linear-rail-slide-3pcs-12mm-L-400mm-rail-3pcs-MGN12H-carriage/1864490738.html) $65.44 (Order individually for free shipping)
+
+LEDENET 18 AWG RGB Extension Cable Line 4 Color for RGB LED Strip Light Ribbon Lamp 4 Stand Cord Wire 10 Meters 33ft (18AWG RGB Cable) - Adam purchased $18.99 (Adam, Nate, Jordan)
