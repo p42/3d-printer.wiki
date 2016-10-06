@@ -39,3 +39,5 @@ https://www.amazon.com/gp/product/B019D3VZYE/ref=oh_aui_detailpage_o08_s00?ie=UT
 Screws
 https://www.amazon.com/gp/product/B017NBZK7G/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 https://www.amazon.com/gp/product/B00W97N9X2/ref=oh_aui_detailpage_o01_s01?ie=UTF8&psc=1
+Rails
+https://www.aliexpress.com/item/Kossel-Mini-MGN12-12mm-miniature-linear-rail-slide-3pcs-12mm-L-400mm-rail-3pcs-MGN12H-carriage/32433104335.html?spm=2114.13010608.0.0.G9nVgk
