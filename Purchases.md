@@ -23,3 +23,19 @@ Nate ordered a controller kit...http://www.amazon.com/OSOYOO-Printer-Controller-
 Linear Rail Slide [AliExpress](http://www.aliexpress.com/item/Kossel-Mini-MGN12-12mm-miniature-linear-rail-slide-3pcs-12mm-L-400mm-rail-3pcs-MGN12H-carriage/1864490738.html) $65.44 (Order individually for free shipping)
 
 LEDENET 18 AWG RGB Extension Cable Line 4 Color for RGB LED Strip Light Ribbon Lamp 4 Stand Cord Wire 10 Meters 33ft (18AWG RGB Cable) - Adam purchased $18.99 (Adam, Nate, Jordan)
+
+Belts
+https://www.amazon.com/gp/product/B00F2IQNX8/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+Pulleys
+https://www.amazon.com/gp/product/B019GI5DVC/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+Fans
+https://www.amazon.com/gp/product/B01CZFUOD0/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+ARms
+https://www.amazon.com/gp/product/B010NA1EJ2/ref=oh_aui_detailpage_o01_s01?ie=UTF8&psc=1
+Bed
+https://www.amazon.com/gp/product/B016CIRVPU/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1
+Glass
+https://www.amazon.com/gp/product/B019D3VZYE/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1
+Screws
+https://www.amazon.com/gp/product/B017NBZK7G/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+https://www.amazon.com/gp/product/B00W97N9X2/ref=oh_aui_detailpage_o01_s01?ie=UTF8&psc=1
